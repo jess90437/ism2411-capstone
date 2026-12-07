@@ -7,9 +7,9 @@
 
 ## Video Presentation
 
-[![Watch the Capstone Presentation](https://img.youtube.com/vi/YOUR_VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
+[![Watch the Capstone Presentation](https://img.youtube.com/vi/rs58qIKQPF4/0.jpg)](https://youtu.be/rs58qIKQPF4)
 
-> **Video Link:** [Watch Presentation on YouTube](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
+> **Video Link:** [Watch Presentation on YouTube](https://youtu.be/rs58qIKQPF4)
 
 ---
 
