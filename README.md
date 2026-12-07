@@ -27,8 +27,39 @@ This capstone project analyzes digital marketing campaign performance—specific
 ## Repository Structure
 
 ```text
-├── README.md                      # Project documentation and overview
-├── capstone_jessebrener.py        # Main Python script for data cleaning, analysis, and chart generation
-├── [Your_Report_Filename].pdf     # Written capstone executive report
-├── data/                          # Raw and/or cleaned campaign datasets (.csv)
-└── charts/                        # Exported data visualizations (.png)
+├── README.md                                     # Project documentation and overview
+├── capstone_jessebrener.py                       # Main Python script for data cleaning, analysis, and chart generation
+├── ISM2411 Capstone_Marketing Analysis.pdf     # Written capstone executive report
+├── data/                                         # Raw and/or cleaned campaign datasets (.csv)
+└── charts/                                       # Exported data visualizations (.png)
+```
+
+---
+
+## How to Run the Analysis
+
+### 1. Prerequisites
+Ensure you have **Python 3.9+** installed along with the required data analysis and visualization libraries:
+
+```bash
+pip install pandas numpy matplotlib seaborn
+```
+
+### 2. Clone the Repository
+```bash
+git clone https://github.com/jess90437/ism2411-capstone.git
+cd ism2411-capstone
+```
+
+### 3. Execute the Script
+Run the main analysis script from the repository root so relative paths to `data/` and `charts/` resolve properly:
+
+```bash
+python capstone_jessebrener.py
+```
+
+---
+
+## Data Source
+* **Dataset:** capstone_marketing.csv / ISM2411 course materials
+* **Location:** Stored in the `data/` directory.
